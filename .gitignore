@@ -1,8 +1,9 @@
 watch_later/
+changerefresh.lua
 downloads/
 cache/
 watch_history.jsonl
-changerefresh.lua
+script-opts/screenshotfolder.conf
 scripts/webtorrent.js
 sponsorblock.txt
 *.orig
